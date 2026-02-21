@@ -1,0 +1,107 @@
+html, body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a{
+    color: #ee6123;
+    font-weight : bold;
+    text-decoration: none; 
+}
+
+header{
+    padding: 30px;
+}
+
+header #logo{
+    height: 50px;
+}
+
+footer{
+    text-align: center;
+    padding: 30px;
+    font-size: 0.9em;
+}
+
+footer #logo{
+    height: 35px;
+    margin: 10px;
+}
+
+h1{
+    text-align: center;
+    color : white;
+    font-weight: 400; 
+    font-size: 2.9em;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+h2{
+    text-align: center;
+    color : white;
+    font-weight: 500;
+    font-weight: 400; 
+    text-transform: uppercase; 
+}
+
+h3{
+    color : #ee6123;
+    padding-bottom: 30px;
+    text-transform: uppercase; 
+}
+
+#hello{
+    background-image: url('Pictures/hello.jpg');
+    background-size: cover;
+    height: 500px;
+}
+
+#hello form{
+    text-align: center;
+    margin-top: 30px;
+}
+
+input[type=url]{
+    border-radius: 5px;
+    padding: 17px 30px;
+    border: none;
+    width: 50%;
+    font-size: 1.3em;
+    box-shadow: 2px 2px 2px 0 rgba(0,0,0,0.4);
+}
+
+input[type=submit]{
+    cursor: pointer;
+    border-radius: 10px;
+    padding: 17px 30px;
+    border: none;
+    
+    font-size: 1.3em;
+    box-shadow: 2px 2px 2px 0 rgba(0,0,0,0.4);
+    text-transform : uppercase;
+    background: #ee6123;
+    color: white;
+    font-weight: 700;
+}
+
+#brands{
+    color: white;
+    margin: 20px;
+    padding: 30px;
+    text-align: center;
+    border: 2px, solid white;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+#brands .container{
+    width: 1100px;
+    margin: 0;
+}
+
+.picture{
+    height: 35px;
+    margin: 15px;
+}
